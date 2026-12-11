@@ -131,3 +131,15 @@
   disclosure: 公開
   status: 稼働
   note: 2026-11-18 に作成（判断記録 0008）。最初の書き出しは、月次マージの後に worklog のあるマシンから PR で出す。月次マージの担当は所長。
+
+- name: nro-45m-system-renewal-2027
+  url: https://github.com/nobeyama-radio-observatory/nro-45m-system-renewal-2027
+  kind: study
+  categories: [経緯, 資産]
+  description: 45m 鏡の計算機システムの更新の検討。利用者に観測計画の立案、観測提案の提出、観測指示書の作成、観測、データの取得を提供する、ハードウェアと外部サービスの構成の検討の経緯と判断を置く。業者、メーカー、金額は書かない。
+  owner_role: 計算機グループ
+  update: 随時
+  disclosure: 公開（一部は所在のみ）
+  status: 準備中
+  related: [nro-45m-control, nro-user-tools, nro-data]
+  note: 2026-12-11 に作成（判断記録 0014）。名前の 2027 は検討を始めた年で、更新の目標の年度ではない。実装が始まったら、コードは製品リポジトリに、部品のあいだの契約は nro45-interfaces に置く。
