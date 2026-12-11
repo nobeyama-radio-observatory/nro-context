@@ -26,6 +26,7 @@
 | sw-obs-ui | 観測の操作のユーザーインターフェース | [nro-45m-control](https://github.com/nobeyama-radio-observatory/nro-45m-control/blob/main/assets.yaml) |
 | sw-remote-obs | リモート観測のシステム | [nro-45m-control](https://github.com/nobeyama-radio-observatory/nro-45m-control/blob/main/assets.yaml) |
 | ctl-computers | 制御用の計算機と仮想化の基盤 | [nro-45m-control](https://github.com/nobeyama-radio-observatory/nro-45m-control/blob/main/assets.yaml) |
+| ctl-obs-accounts | 観測用アカウントの発行 | [nro-45m-control](https://github.com/nobeyama-radio-observatory/nro-45m-control/blob/main/assets.yaml) |
 | sw-cosmos-lc | 各装置の Local Controller（COSMOS の一部） | [nro-45m-control](https://github.com/nobeyama-radio-observatory/nro-45m-control/blob/main/assets.yaml) |
 | sw-cosmos-merge | マージ（COSMOS の一部） | [nro-45m-control](https://github.com/nobeyama-radio-observatory/nro-45m-control/blob/main/assets.yaml) |
 | be-sam45 | SAM45（分光計） | [nro-45m-spectrometer](https://github.com/nobeyama-radio-observatory/nro-45m-spectrometer/blob/main/assets.yaml) |
@@ -48,6 +49,8 @@
 | db-radio-archive | 電波アーカイブ | [nro-data](https://github.com/nobeyama-radio-observatory/nro-data/blob/main/assets.yaml) |
 | db-yksp-delivery | YKSP の観測生データの保管と配信（暫定） | [nro-data](https://github.com/nobeyama-radio-observatory/nro-data/blob/main/assets.yaml) |
 | tool-obs-script | 観測指示書の作成ソフト | [nro-user-tools](https://github.com/nobeyama-radio-observatory/nro-user-tools/blob/main/assets.yaml) |
+| tool-obs-planning | 観測計画の立案のツール | [nro-user-tools](https://github.com/nobeyama-radio-observatory/nro-user-tools/blob/main/assets.yaml) |
+| tool-proposal-form | 観測提案の受け付けのしくみ | [nro-user-tools](https://github.com/nobeyama-radio-observatory/nro-user-tools/blob/main/assets.yaml) |
 | tool-newstar | NEWSTAR | [nro-user-tools](https://github.com/nobeyama-radio-observatory/nro-user-tools/blob/main/assets.yaml) |
 | tool-nostar | NOSTAR | [nro-user-tools](https://github.com/nobeyama-radio-observatory/nro-user-tools/blob/main/assets.yaml) |
 | tool-cont | cont | [nro-user-tools](https://github.com/nobeyama-radio-observatory/nro-user-tools/blob/main/assets.yaml) |
